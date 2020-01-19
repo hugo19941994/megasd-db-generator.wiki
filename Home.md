@@ -1,3 +1,3 @@
 # MegaSD DB Generator
 
-* [User Guide]()
+* [User Guide](https://github.com/hugo19941994/megasd-db-generator/wiki/User-Guide)
