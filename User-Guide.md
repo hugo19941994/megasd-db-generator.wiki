@@ -1,6 +1,4 @@
-# User Guide
-
-Quick guide to add thumbnails, year and genre info in your MegaSD.
+Quick guide to add **thumbnails**, **year** and **genre** info to your MegaSD menu.
 
 ## Windows
 
