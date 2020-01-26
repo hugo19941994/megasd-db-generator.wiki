@@ -1,6 +1,6 @@
 Quick guide to add **thumbnails**, **year** and **genre** info to your MegaSD menu.
 
-You don't need to name your ROMs like the DB, or change the way to sort them. It matches ROMs automatically using CRC values.
+You don't need to name your ROMs like the DB, or change the way you sort them. It matches ROMs automatically using CRC values.
 
 ## Windows
 
