@@ -1,5 +1,7 @@
 Quick guide to add **thumbnails**, **year** and **genre** info to your MegaSD menu.
 
+You don't need to name your ROMs like the DB, or change the way to sort them. It matches ROMs automatically using CRC values.
+
 ## Windows
 
 1. Download the [GameDBManagerMD](https://github.com/Terraonion-dev/GameDBManagerMD/raw/master/Built/GameDbManagerMD.exe) software from Terraonion's Github repo.
