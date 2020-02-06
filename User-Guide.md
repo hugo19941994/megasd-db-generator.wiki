@@ -20,6 +20,10 @@ You don't need to name your ROMs like the DB, or change the way you sort them. I
 
 [[images/4.png]]
 
+### Troubleshooting
+
+If your `.cue` files seem to get ignored check if you have hidden dotfiles in your SD card and delete them.
+
 
 ## macOS, Linux
 
