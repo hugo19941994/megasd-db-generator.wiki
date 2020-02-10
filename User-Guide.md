@@ -4,19 +4,18 @@ You don't need to name your ROMs like the DB, or change the way you sort them. I
 
 ## Windows
 
-1. Download the [GameDBManagerMD](https://github.com/Terraonion-dev/GameDBManagerMD/raw/master/Built/GameDbManagerMD.exe) software from Terraonion's Github repo.
-2. Download the latest DB pack from our [releases](https://github.com/hugo19941994/megasd-db-generator/releases/latest)
-3. Extract the content of the zip file into the same folder as the GameDBManagerMD
+1. Download the [GameDbManagerMD.zip file](https://github.com/Terraonion-dev/GameDBManagerMD/releases/latest) from Terraonion's Github repo and extract the software into a folder
+2. Download the latest DB pack from our [releases](https://github.com/hugo19941994/megasd-db-generator/releases/latest) and extract the content of the zip file into the same folder as the GameDBManagerMD
 
 [[images/1.png]]
 
 [[images/2.png]]
 
-4. Open the GameDBManager and convert the images to tiles (this might take a minute)
+3. Open the GameDBManager and convert the images to tiles (this might take a minute)
 
 [[images/3.png]]
 
-5. Scan Roms by selecting your SD card
+4. Scan Roms by selecting your SD card
 
 [[images/4.png]]
 
