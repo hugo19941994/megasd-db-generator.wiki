@@ -5,6 +5,9 @@ You don't need to name your ROMs like the DB, or change the way you sort them. I
 ## Windows
 
 1. Download the [GameDbManagerMD.zip file](https://github.com/Terraonion-dev/GameDBManagerMD/releases/latest) from Terraonion's Github repo and extract the software into a folder
+
+    a. If you are using the WIP SSDS3 pack download the SSDS3 tool [here](https://github.com/Terraonion-dev/GameDBManagerPCE/raw/master/Built/GameDbManagerPCE.exe)
+
 2. Download the latest DB pack from our [releases](https://github.com/hugo19941994/megasd-db-generator/releases/latest) and extract the content of the zip file into the same folder as the GameDBManagerMD
 
 [[images/1.png]]
