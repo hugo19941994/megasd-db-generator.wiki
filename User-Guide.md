@@ -47,7 +47,7 @@ go get github.com/bodgit/megasd/...
 megasd import /path/to/db.xml
 ```
 
-5. Scan your SD card:
+5. Scan your SD card (this can take a while):
 
 ```
 # Just examples, your directory will probably be different
