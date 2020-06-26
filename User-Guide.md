@@ -31,6 +31,8 @@ If your `.cue` files seem to get ignored check if you have hidden dotfiles in yo
 
 [GameDBManagerMD was ported to golang by bodgit and works in multiple platforms](https://github.com/bodgit/megasd)
 
+[I've recorded a short video executing these commands, in case someone finds it useful](https://asciinema.org/a/csTMLfQyP2m5OQYms0kbOrhbQ)
+
 1. No pre-built binaries are available. Install go (e.g. [brew](https://brew.sh/) in macOS or your distro's package manager)
 2. Download the tool: 
 
