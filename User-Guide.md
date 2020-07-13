@@ -10,6 +10,8 @@ You don't need to name your ROMs like the DB, or change the way you sort them. I
 
 2. Download the latest DB pack from our [releases](https://github.com/hugo19941994/megasd-db-generator/releases/latest) and extract the content of the zip file into the same folder as the GameDBManagerMD
 
+    a. The WIP pack for the SSDS3 can be downloaded [here](https://github.com/hugo19941994/megasd-db-generator/releases/tag/2020-02-02)
+
 [[images/1.png]]
 
 [[images/2.png]]
